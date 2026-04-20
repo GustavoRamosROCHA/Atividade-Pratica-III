@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.trabalho {
+  display: flex;
+}
+
+p {
+  color: white;
+}
+
+.linha {
+  padding: 3vh 3vw;
+  color: black;
+  background: rgb(0, 238, 255);
+}
+
+.corpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.caixa {
+  display: flex;
+  gap: 20px;
+  margin: 5px;
+}
+
+.caixa1,
+.caixa2 {
+  background: rgb(166, 245, 248);
+  flex: 1;
+  height: 20vh;
+}
+
+.col {
+  display: flex;
+}
+
+.tab1,
+.tab2 {
+  min-height: 10vh;
+  background: black;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+}
+
+span {
+  display: flex;
+  flex: 1;
+  background: rgb(2, 50, 153);
+  justify-content: center;
+  align-items: center;
+  height: 20vh;
+  margin-top: 20vh;
+}

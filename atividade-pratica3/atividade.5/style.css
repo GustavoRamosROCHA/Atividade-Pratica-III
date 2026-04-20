@@ -1,0 +1,41 @@
+* {
+  padding: 0%;
+  margin: 0%;
+}
+.caixa {
+  display: flex;
+  gap: 20px;
+  margin: 5px;
+}
+.caixa1,
+.caixa2,
+.caixa3 {
+  display: flex;
+  flex-wrap: wrap;
+  height: 20vh;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: calc(33.33 -20px);
+  justify-content: center;
+  align-items: center;
+  background: rgb(166, 245, 248);
+}
+.caixas2 {
+  display: flex;
+  gap: 20px;
+  margin: 5px;
+  flex: 1 1 calc(33 33 - 20);
+}
+.caixa4,
+.caixa5,
+.caixa6 {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: calc(33.33 -20px);
+  background: rgb(166, 245, 248);
+  flex-wrap: wrap;
+  height: 25vh;
+}

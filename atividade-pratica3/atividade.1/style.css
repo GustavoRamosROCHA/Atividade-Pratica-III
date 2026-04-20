@@ -1,0 +1,34 @@
+.trabalho {
+  display: flex;
+}
+.coluna {
+  display: flex;
+  height: 100vh;
+  width: 10vw;
+  background: rgb(2, 50, 153);
+  color: white;
+  flex-direction: column;
+}
+
+.linha {
+  color: black;
+  background: rgb(0, 238, 255);
+}
+.corpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+.caixas {
+  display: flex;
+  gap: 10px;
+  margin: 5px;
+}
+.caixa1,
+.caixa2,
+.caixa3 {
+  display: flex;
+  flex: 1;
+  background: rgb(166, 245, 248);
+  height: 15vh;
+}

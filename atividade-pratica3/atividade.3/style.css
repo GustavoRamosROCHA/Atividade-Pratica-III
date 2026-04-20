@@ -1,0 +1,52 @@
+body {
+  margin: 0px;
+}
+.trabalho {
+  display: flex;
+}
+.coluna {
+  display: flex;
+  height: 100vh;
+  width: 10vw;
+  background: rgb(2, 50, 153);
+  color: white;
+  flex-direction: column;
+}
+
+.linha {
+  color: black;
+  background: rgb(0, 238, 255);
+}
+.corpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.quadrado {
+  display: flex;
+  gap: 20px;
+  margin: 5px;
+}
+.quadrado1,
+.quadrado2,
+.quadrado3 {
+  display: flex;
+  background: rgb(0, 162, 255);
+  flex-wrap: wrap;
+  flex: 1;
+  height: 20vh;
+}
+.caixa {
+  display: flex;
+  gap: 20px;
+}
+.caixa1 {
+  background: rgb(166, 245, 248);
+  flex: 1;
+  max-width: 70%;
+  height: 70vh;
+}
+.caixa2 {
+  background: rgb(61, 94, 70);
+  width: 30%;
+}
